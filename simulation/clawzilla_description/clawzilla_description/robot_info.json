@@ -1,0 +1,26 @@
+{
+  "dof": 6,
+  "home_deg": [
+    0,
+    0,
+    -90,
+    0,
+    0,
+    -90
+  ],
+  "joint_axes": [
+    "+Z",
+    "-X",
+    "-X",
+    "+X",
+    "-Z",
+    "+X"
+  ],
+  "mode": "custom Clawzilla",
+  "link_lengths_mm": [
+    105.5,
+    65.5,
+    45.5,
+    45.5
+  ]
+}

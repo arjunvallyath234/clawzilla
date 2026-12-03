@@ -1,0 +1,299 @@
+<?xml version="1.0"?>
+<!-- 6-DOF Clawzilla exported from Acuila Designer. Lengths in metres, joint values in radians (zero = CAD pose).
+     Meshes: the real CAD parts as STL files (millimetres, scale 0.001). Masses: servos 57.2 g, printed parts 0.5 g/cm3; inertias computed from the meshes. -->
+<robot name="clawzilla_6dof">
+  <material name="c141_144_153"><color rgba="0.55294118 0.56470588 0.6 1"/></material>
+  <material name="c43_46_53"><color rgba="0.16862745 0.18039216 0.20784314 1"/></material>
+  <material name="c154_159_168"><color rgba="0.60392157 0.62352941 0.65882353 1"/></material>
+  <material name="c125_130_139"><color rgba="0.49019608 0.50980392 0.54509804 1"/></material>
+  <material name="c174_178_185"><color rgba="0.68235294 0.69803922 0.7254902 1"/></material>
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.005" rpy="0 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c141_144_153"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.005" rpy="0 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.05" rpy="0 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.05" rpy="0 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.2752091e-8 -0.012624832 0.020522638" rpy="0 0 0"/>
+      <mass value="0.11860342"/>
+      <inertia ixx="0.000098809308" ixy="-3.947201e-11" ixz="-1.9873221e-11" iyy="0.00015491189" iyz="0.0000066594669" izz="0.00018949216"/>
+    </inertial>
+  </link>
+  <link name="link_1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/link1.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c154_159_168"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/link1.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.016937 0.03825 0.04275" rpy="1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.016937 0.03825 0.04275" rpy="1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000046189715 0.036254117 0.026263335" rpy="0 0 0"/>
+      <mass value="0.069401802"/>
+      <inertia ixx="0.000029395408" ixy="-6.3982156e-9" ixz="-8.6882671e-9" iyy="0.000028579354" iyz="-0.0000024402589" izz="0.000014700432"/>
+    </inertial>
+  </link>
+  <link name="link_2">
+    <visual>
+      <origin xyz="0 0 0.017" rpy="0 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c125_130_139"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.017" rpy="0 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.034 0 -0.0075" rpy="1.5707963 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_105p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c154_159_168"/>
+    </visual>
+    <collision>
+      <origin xyz="0.034 0 -0.0075" rpy="1.5707963 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_105p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.000062 -0.000001 0.13975" rpy="1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="0.000062 -0.000001 0.13975" rpy="1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.016571915 -0.0014030131 0.11768391" rpy="0 0 0"/>
+      <mass value="0.070010344"/>
+      <inertia ixx="0.000072008507" ixy="4.2051854e-8" ixz="-0.0000035783645" iyy="0.000072738151" iyz="2.096877e-7" izz="0.000015755112"/>
+    </inertial>
+  </link>
+  <link name="link_3">
+    <visual>
+      <origin xyz="0 0.017 0" rpy="0 1.5707963 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c125_130_139"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0.017 0" rpy="0 1.5707963 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.034 -0.0475 0" rpy="0 1.5707963 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_65p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c154_159_168"/>
+    </visual>
+    <collision>
+      <origin xyz="0.034 -0.0475 0" rpy="0 1.5707963 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_65p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.033938 0.09975 -0.000001" rpy="0 1.5707963 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="0.033938 0.09975 -0.000001" rpy="0 1.5707963 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.016459749 0.082403689 0.001461499" rpy="0 0 0"/>
+      <mass value="0.067130344"/>
+      <inertia ixx="0.000037249016" ixy="-0.000002372831" ixz="-5.3007608e-8" iyy="0.000015632691" iyz="2.5456931e-7" izz="0.000037977473"/>
+    </inertial>
+  </link>
+  <link name="link_4">
+    <visual>
+      <origin xyz="-0.034 0 -0.017" rpy="3.1415927 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c125_130_139"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.034 0 -0.017" rpy="3.1415927 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.0675" rpy="-1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_45p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c154_159_168"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0675" rpy="-1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_45p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.017 0 -0.085437" rpy="3.1415927 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.017 0 -0.085437" rpy="3.1415927 0 0"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.017504165 0.011628317 -0.064550292" rpy="0 0 0"/>
+      <mass value="0.065690344"/>
+      <inertia ixx="0.000028927768" ixy="-3.8511537e-7" ixz="0.0000017926658" iyy="0.000022073942" iyz="0.0000021201885" izz="0.000018874073"/>
+    </inertial>
+  </link>
+  <link name="link_5">
+    <visual>
+      <origin xyz="0 -0.017 0" rpy="-1.5707963 0 3.1415927"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c125_130_139"/>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.017 0" rpy="-1.5707963 0 3.1415927"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/hinge_frame.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.017 0 0.06" rpy="-1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_45p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c154_159_168"/>
+    </visual>
+    <collision>
+      <origin xyz="0.017 0 0.06" rpy="-1.5707963 0 -1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/universal_link_45p5mm.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.016938 0 -0.075999" rpy="0 -1.5707963 -3.1415927"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="0.016938 0 -0.075999" rpy="0 -1.5707963 -3.1415927"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.000047928609 0.011218143 -0.071440918" rpy="0 0 0"/>
+      <mass value="0.065690344"/>
+      <inertia ixx="0.000034158072" ixy="8.1766951e-9" ixz="-1.4351019e-8" iyy="0.000026792321" iyz="0.0000046669936" izz="0.00002051193"/>
+    </inertial>
+  </link>
+  <link name="link_6">
+    <visual>
+      <origin xyz="-0.034 0 0" rpy="-1.5707963 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/wrist_fixed_jaw.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c174_178_185"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.034 0 0" rpy="-1.5707963 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/wrist_fixed_jaw.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.03400001 -0.01699999 -0.04675002" rpy="0 -1.5707963 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c43_46_53"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.03400001 -0.01699999 -0.04675002" rpy="0 -1.5707963 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/motor_placeholder.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.019887328 -0.0000053585304 -0.053544579" rpy="0 0 0"/>
+      <mass value="0.074158119"/>
+      <inertia ixx="0.000038056152" ixy="-7.8377657e-9" ixz="0.0000053390236" iyy="0.000045605488" iyz="2.7001047e-9" izz="0.000020624579"/>
+    </inertial>
+  </link>
+  <link name="gripper_jaw">
+    <visual>
+      <origin xyz="0.02815186 0.017 0.03732341" rpy="-0.92456721 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/moving_jaw.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="c174_178_185"/>
+    </visual>
+    <collision>
+      <origin xyz="0.02815186 0.017 0.03732341" rpy="-0.92456721 0 1.5707963"/>
+      <geometry><mesh filename="package://clawzilla_description/meshes/moving_jaw.stl" scale="0.001 0.001 0.001"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.019572034 0.016999975 -0.03122471" rpy="0 0 0"/>
+      <mass value="0.012725686"/>
+      <inertia ixx="0.0000050934504" ixy="-3.0393451e-12" ixz="-0.0000016625542" iyy="0.000004555526" iyz="-5.756369e-12" izz="0.0000034846024"/>
+    </inertial>
+  </link>
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link"/>
+    <child link="link_1"/>
+    <origin xyz="0 0 0.05" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-3.1415927" upper="3.1415927" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/>
+    <child link="link_2"/>
+    <origin xyz="-0.016937 0.03825 0.04275" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit lower="-3.1415927" upper="3.1415927" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/>
+    <child link="link_3"/>
+    <origin xyz="0.000062 -0.000001 0.13975" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit lower="-3.1415927" upper="3.1415927" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3"/>
+    <child link="link_4"/>
+    <origin xyz="0.033938 0.09975 -0.000001" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-3.1415927" upper="3.1415927" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4"/>
+    <child link="link_5"/>
+    <origin xyz="-0.017 0 -0.085437" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit lower="-3.1415927" upper="3.1415927" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5"/>
+    <child link="link_6"/>
+    <origin xyz="0.016938 0 -0.075999" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-3.1415927" upper="3.1415927" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="gripper_joint" type="revolute">
+    <parent link="link_6"/>
+    <child link="gripper_jaw"/>
+    <origin xyz="-0.03400001 -0.01699999 -0.04675002" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="-0.52359878" upper="0.62831853" effort="1.5" velocity="4"/>
+    <dynamics damping="0.05" friction="0.01"/>
+  </joint>
+  <joint name="tool0_fixed" type="fixed">
+    <parent link="link_6"/>
+    <child link="tool0"/>
+    <origin xyz="-0.0287 0 -0.12696" rpy="3.1415927 0 3.1415927"/>
+  </joint>
+  <link name="tool0"/>
+</robot>

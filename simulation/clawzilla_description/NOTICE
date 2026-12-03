@@ -1,0 +1,14 @@
+Clawzilla
+Copyright 2026 Arjun Vallyath Anil (Acuila Designer)
+
+This product includes the design files, documentation and software of the
+Clawzilla open robot arm, licensed under the Apache License, Version 2.0
+(see the LICENSE file).
+
+"Clawzilla" and "Acuila Designer" are names of the copyright holder. The
+Apache License does not grant permission to use these names.
+
+meshes/motor_placeholder.stl is a simplified
+stand-in with the outline of a Dynamixel XL430, for display only. It is not an
+official model. Dynamixel is a trademark of ROBOTIS; this project is not
+affiliated with or endorsed by ROBOTIS.
