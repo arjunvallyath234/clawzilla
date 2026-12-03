@@ -80,8 +80,8 @@ Also needed (not included): screws and nuts for the servo holes, servo cables, a
 Clawzilla G1 has fixed link lengths and a fixed joint layout. If you want **other link lengths or other joint orientations**, design your own Clawzilla with the cobot designer on **[acuiladesigner.com](https://acuiladesigner.com)**: choose the number of joints (up to 7), the length of every link and the axis of every joint. The designer places the motors, hinge frames and links on the screw holes, shows the kinematics, and exports a print list and a ROS 2 / MuJoCo package for your own design.
 
 <p align="center">
-  <img src="images/acuila_designer.png" alt="Screenshot of the Acuila Designer" width="900"><br>
-  <em>Screenshot of the cobot designer (acuiladesigner.com): link lengths and joint axes are chosen on the left, the robot is shown on the right.</em>
+  <img src="images/acuila_designer_demo.gif" alt="Acuila Designer: changing link lengths and joint directions" width="900"><br>
+  <em>The cobot designer (acuiladesigner.com): change the link lengths and the joint axes, and the robot updates.</em>
 </p>
 
 ## 4. Assembly
