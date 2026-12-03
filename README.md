@@ -282,12 +282,47 @@ source ~/ros2_ws/install/setup.bash
 
 ## 8. MuJoCo
 
+This was tested on Ubuntu 24.04 (WSL 2 on Windows). MuJoCo does not need ROS 2.
+
+<p align="center">
+  <img src="images/mujoco_demo.gif" alt="Clawzilla in MuJoCo" width="580"><br>
+  <em>Clawzilla in MuJoCo: the tool follows a circle (inverse kinematics) while the gripper opens and closes.</em>
+</p>
+
+### Step 1: Install MuJoCo
+
+Ubuntu 24.04 does not allow a plain `pip install` outside a virtual environment, so create one first:
+
 ```bash
+sudo apt install -y python3-venv python3-pip git
+python3 -m venv ~/mj_env
+source ~/mj_env/bin/activate
 pip install mujoco numpy
-cd simulation/clawzilla_description
-python3 scripts/view_mujoco.py                 # on macOS: mjpython scripts/view_mujoco.py
-python3 scripts/view_mujoco.py --demo hold     # hold the home pose; pause with Space and drag joints in the Joint panel
+python3 -c "import mujoco; print('MuJoCo', mujoco.__version__)"
 ```
+
+This should print the MuJoCo version.
+
+### Step 2: Get the files
+
+Skip this if you already cloned the repository for ROS 2.
+
+```bash
+cd ~
+git clone https://github.com/arjunvallyath234/clawzilla.git
+```
+
+### Step 3: Run the simulation
+
+```bash
+source ~/mj_env/bin/activate        # in every new terminal
+cd ~/clawzilla/simulation/clawzilla_description
+python3 scripts/view_mujoco.py                 # the tool follows a circle, the gripper opens and closes
+python3 scripts/view_mujoco.py --demo hold     # hold the home pose; pause with Space and drag joints in the Joint panel
+python3 scripts/view_mujoco.py --demo swing    # joint 1 swings left and right
+```
+
+Close the viewer window to stop. On macOS start it with `mjpython` instead of `python3`.
 
 A URDF has no motors, so the script adds a PD controller and gravity compensation to every joint. Contacts between parts are off by default.
 
