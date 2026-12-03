@@ -3,7 +3,7 @@
 An open-source, 3D-printable, modular 6-DOF robot arm with a gripper.
 
 <p align="center">
-  <img src="images/clawzilla_rotation.gif" alt="Clawzilla G1 rotating" width="560">
+  <img src="images/clawzilla_roar.gif" alt="Clawzilla G1 rotating" width="560">
 </p>
 
 > ## ⚠️ Please read first
